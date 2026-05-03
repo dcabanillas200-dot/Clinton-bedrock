@@ -1,2 +1,3 @@
-# Clinton-bedrock
-Clinton es un optimizador de shaders para que no se crashe
+# Clinton be
+
+Esta aplicación, llamada **Clinton be**, es una aplicación creada por **Onion**. Fue diseñada para **Shaders** que funcionan almacenando en caché.
